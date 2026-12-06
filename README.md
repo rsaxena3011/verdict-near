@@ -112,7 +112,7 @@ hackathon rules require.
 - **Baseline (pre-existing, not judged):** everything under
   `baseline/`, a verbatim copy of https://github.com/rsaxena3011/verdict
   at commit `eb1094717ebe0524d3e735c2bc0a526c2218f1a7` (see
-  BASELINE.md). That code was the C097 Open Agent Hackathon entry
+  BASELINE.md). That code was an earlier Open Agent Hackathon entry
   (Track 02, filed Oct 27 2026) for a different organiser; it has
   never been submitted to NEAR Hackathon. The local git history of
   this repository starts with the baseline import commit, so the diff
